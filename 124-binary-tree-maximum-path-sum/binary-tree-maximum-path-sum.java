@@ -28,9 +28,9 @@ class Solution {
         int right = Math.max(0, helper(node.right));
 
 
-        int pathSum = left + right + node.val;
+        //int pathSum = left + right + node.val;
 
-        ans = Math.max(ans, pathSum);
+        ans = Math.max(ans,left + right + node.val);
 
         return Math.max(left, right) + node.val;
     }
