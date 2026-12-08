@@ -24,11 +24,9 @@ class Solution {
     int helper(TreeNode node){
         if(node == null) return 0;
 
-        int left = helper(node.left);
-        int right = helper(node.right);
+        int left = Math.max(0, helper(node.left));
+        int right = Math.max(0, helper(node.right));
 
-        left = Math.max(left, 0);
-        right = Math.max(0, right); 
 
         int pathSum = left + right + node.val;
 
